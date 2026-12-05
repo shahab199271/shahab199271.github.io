@@ -44,6 +44,21 @@ h3 { font-size: 1.04rem; line-height: 1.5; margin: 0 0 6px; }
 .muted { color: var(--sub); }
 .hero p.intro { width: 100%; max-width: none; margin: 0 0 18px; line-height: 1.8; text-align: justify; text-align-last: left; text-justify: inter-word; }
 .hero p.intro:last-of-type { margin-bottom: 0; }
+
+/* Consistent alignment for all multi-line content, without stretching final lines. */
+section p,
+section li,
+section .organization,
+section .authors,
+section .pub-title,
+section .status,
+section h3:not(.pub-heading),
+footer p {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+}
+
 .affiliation { font-size: .95rem; margin: 0; }
 .hero .jump { display: inline-block; margin-top: 24px; font-size: .9rem; font-weight: 650; }
 section { padding: 40px 0; border-bottom: 1px solid var(--line); }
